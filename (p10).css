@@ -1,0 +1,55 @@
+                                  /* CSS PROPERTY FOR PROJ-10 */
+/* Remove default spacing */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation bar */
+.navbar {
+    background-color: #222;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 30px;
+}
+
+/* Website logo */
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Center menu */
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+/* Right menu */
+.right-menu {
+    display: flex;
+    gap: 25px;
+}
+
+/* Navigation links */
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Hover effect */
+.navbar a:hover {
+    color: orange;
+}
+
+/* Main content */
+.content h2 {
+    margin: 0;
+}
+
+.content p {
+    margin: 0;
+}

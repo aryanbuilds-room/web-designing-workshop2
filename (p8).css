@@ -1,0 +1,53 @@
+                                /* CSS PROPERTY OF PROJ-8 */
+body {
+    font-family: "Times New Roman", serif;
+}
+
+/* Main container */
+.container {
+    border: 2px solid black;
+    padding: 15px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 190px;
+}
+
+/* Student card */
+.card {
+    width: 220px;
+    height: 155px;
+    text-align: center;
+    padding: 10px;
+    box-shadow: 0px 3px 8px lightgray;
+    border-radius: 8px;
+}
+
+/* Blue circle */
+.circle {
+    width: 68px;
+    height: 68px;
+    background-color: #087cf0;
+    color: white;
+    border-radius: 50%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Student name */
+.card h3 {
+    font-size: 16px;
+    margin: 10px 0 5px;
+}
+
+/* Student details */
+.card p {
+    font-size: 12px;
+    color: gray;
+    line-height: 18px;
+    margin: 0;
+}

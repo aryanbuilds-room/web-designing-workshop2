@@ -1,0 +1,35 @@
+                                 /* CSS PROPERTY OF PROJ-7 */
+body {
+    margin: 5px;
+}
+
+/* Header styling */
+.header {
+    background-color: lightgray;
+    text-align: center;
+    padding: 10px;
+}
+
+.header span {
+    color: red;
+}
+
+/* First navigation menu */
+.menu {
+    margin-top: 12px;
+}
+
+.menu a {
+    display: inline-block;
+    background-color: lightblue;
+    padding: 8px;
+    margin-right: 5px;
+    text-decoration: none;
+    color: purple;
+}
+
+/* Second navigation menu */
+.dashboard a {
+    background-color: lightgreen;
+    color: green;
+}

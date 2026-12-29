@@ -1,0 +1,66 @@
+                                      /* CSS PROPERTY FOR PROJ-9 */
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Main container */
+.container {
+    background-color: #f5f5f5;
+    border: 2px solid black;
+    padding: 20px;
+    margin: 20px auto;
+    min-height: 250px;
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Product grid */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+/* Product card */
+.card {
+    background-color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px lightgray;
+}
+
+/* Product image */
+.card img {
+    max-width: 100%;
+}
+
+/* Product name */
+.card h3 {
+    font-size: 16px;
+}
+
+/* Product description */
+.card p {
+    font-size: 12px;
+    color: gray;
+}
+
+/* Tablet view */
+@media screen and (max-width: 1024px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile view */
+@media screen and (max-width: 600px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
